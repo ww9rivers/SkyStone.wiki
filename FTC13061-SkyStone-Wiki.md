@@ -4,6 +4,7 @@ We will document the programming of the FTC Team 13061 robot.
 
 ## Modules
 
+* [RobotConfig](Class-RobotConfig)
 
 ## References
 
